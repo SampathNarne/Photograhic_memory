@@ -1,0 +1,41 @@
+body {
+  text-align: center;
+  font-family: sans-serif;
+  background-color: #fff;
+}
+
+.box-container {
+  height: 500px;
+  width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.line-one, .line-two {
+  display: flex;
+}
+
+.box-one, .box-two, .box-three, .box-four {
+  height: 200px;
+  width: 200px;
+  border: 5px solid black;
+  margin: 15px;
+  border-radius: 25%;
+  cursor: pointer;
+}
+
+.box-one { background-color: rgb(230, 69, 96); }
+.box-two { background-color: green; }
+.box-three { background-color: blue; }
+.box-four { background-color: yellow; }
+
+.flash {
+  background-color: #fff;
+}
+
+.userflash {
+  background-color: rgb(25, 29, 29);
+}
